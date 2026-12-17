@@ -18,7 +18,7 @@ setorder(pts, disp)                                       # largest drawn last
 ev_all <- d[in_core == TRUE, .(hazard = hazard[1], region = World.Region[1], disp = Internal.Displacements_original[1]), by = event_ID]
 ex_id <- as.integer(Sys.getenv("FIG1_FOCAL_ID", NA_character_))
 if (is.na(ex_id) || !ex_id %in% d$event_ID)
-  stop("Set FIG1_FOCAL_ID to the schematic's focal flood in the restricted input bundle.")
+  stop("Set FIG1_FOCAL_ID to the schematic's focal flood in the input bundle.")
 ex <- d[event_ID == ex_id][1]
 stopifnot(ex$hazard == "Flood")
 nb <- d[in_core == TRUE & precision == "Local" & event_ID != ex_id & is.finite(lon)]

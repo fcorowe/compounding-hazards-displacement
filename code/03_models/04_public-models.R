@@ -1,7 +1,7 @@
 # Use the restricted exports created by 03_export-analysis.R.
 suppressPackageStartupMessages({library(data.table); library(fixest)})
 records <- file.path(Sys.getenv("OUT_DIR", "build"), "analysis")
-if (!dir.exists(records)) stop("Restricted exports required. See docs/restricted-inputs.md.")
+if (!dir.exists(records)) stop("Restricted exports required. See docs/inputs.md.")
 D <- fread(file.path(records, "events.csv"))
 L <- D[local_input == TRUE]
 E <- fread(file.path(records, "national-episodes.csv"))

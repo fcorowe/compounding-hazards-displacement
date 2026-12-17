@@ -30,9 +30,9 @@ bash code/run-all.sh --figures-only
 
 With no argument the same command draws all six main and eight supplementary figures. It reads the [figure inputs](data/figure-data/) and writes paired 300 dpi PNG and PDF files to [figures](figures/). Figure 1c uses a transparent image for the neighbour symbols. Its axes, annotations and legend are drawn in R. It replaces files with the same names. Set `FIG_DIR` to choose another destination. Each input folder has a column guide.
 
-## Rebuild with restricted inputs
+## Inputs
 
-The [restricted workflow](docs/restricted-inputs.md) explains how to rebuild the samples, refit the models and recompute the summaries in a separate working copy. The public archive excludes the event, location and national episode tables. No command installs packages.
+The [workflow](docs/inputs.md) explains how to rebuild the samples, refit the models and recompute the summaries in a separate working copy. The public archive excludes the event, location and national episode tables. No command installs packages.
 
 | Question | Start here |
 |---|---|

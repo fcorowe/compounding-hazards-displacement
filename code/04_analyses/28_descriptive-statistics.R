@@ -1,7 +1,7 @@
 # Use the restricted exports created by 03_export-analysis.R.
 suppressPackageStartupMessages(library(data.table))
 records <- file.path(Sys.getenv("OUT_DIR", "build"), "analysis")
-if (!dir.exists(records)) stop("Restricted exports required. See docs/restricted-inputs.md.")
+if (!dir.exists(records)) stop("Restricted exports required. See docs/inputs.md.")
 events <- fread(file.path(records, "events.csv"))
 points <- fread(file.path(records, "locations.csv"))[precision == "Local"]
 local <- events[precision == "Local"]

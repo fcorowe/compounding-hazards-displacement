@@ -19,7 +19,7 @@ case "${1:---figures-only}" in
   --models)
     for table in events national-episodes; do
       if [[ ! -r "$OUT_DIR/analysis/$table.csv" ]]; then
-        echo "Model refitting needs restricted exports. See docs/restricted-inputs.md. Use --figures-only to redraw the figures." >&2
+        echo "Model refitting needs restricted exports. See docs/inputs.md. Use --figures-only to redraw the figures." >&2
         exit 2
       fi
     done
@@ -31,11 +31,11 @@ esac
 # Full replication starts from approved coordinates, extracted covariates and SPEI inputs.
 # The historical audit and raster producers can be inspected separately.
 if [[ ! -d "$DATA_DIR" ]]; then
-  echo "Full analysis needs a separately obtained input bundle. See docs/restricted-inputs.md." >&2
+  echo "Full analysis needs a separately obtained input bundle. See docs/inputs.md." >&2
   exit 2
 fi
 if [[ ! "${FIG1_FOCAL_ID:-}" =~ ^[0-9]+$ ]]; then
-  echo "The full workflow needs FIG1_FOCAL_ID. See docs/restricted-inputs.md." >&2
+  echo "The full workflow needs FIG1_FOCAL_ID. See docs/inputs.md." >&2
   exit 2
 fi
 DATA_DIR="$(cd "$DATA_DIR" && pwd -P)"
@@ -54,7 +54,7 @@ for f in "$src"/{final-locations,cloud-covariates,education-weights}.csv.gz \
          "$DATA_DIR"/outputs/internal-displacements/country_level_indicators.csv \
          "$DATA_DIR"/audit/{idmc-match,split-location-fragments}.csv \
          "$SPEI_DIR"/spei{06,12}.nc "$CE" "$MV" "$R7" "$DATE_ACC"; do
-  if [[ ! -r "$f" ]]; then echo "Missing restricted input $f" >&2; exit 2; fi
+  if [[ ! -r "$f" ]]; then echo "Missing input $f" >&2; exit 2; fi
 done
 python3 -c 'import sys, numpy, pandas; assert sys.version_info >= (3,11)'
 mkdir -p "$OUT_DIR"

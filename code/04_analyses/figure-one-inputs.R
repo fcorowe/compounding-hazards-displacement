@@ -1,4 +1,4 @@
-# Convert the restricted Figure 1 inputs to display geometry and summaries.
+# Convert the Figure 1 inputs to display geometry and summaries.
 # The scale endpoints describe the full map. Individual cells carry only colour.
 write_map <- function(pts, world) {
   robin <- "+proj=robin"

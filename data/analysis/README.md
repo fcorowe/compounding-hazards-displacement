@@ -10,10 +10,10 @@
 
 ## Restricted analysis tables
 
-The files described below are generated locally by the [restricted workflow](../../docs/restricted-inputs.md) in `$OUT_DIR/analysis/`. The public archive contains only the summaries listed above. The separate education export contains `event_ID`, `edu_index` and `edu_msch`.
+The files described below are generated locally by the [workflow](../../docs/inputs.md) in `$OUT_DIR/analysis/`. The public archive contains only the summaries listed above. The separate education export contains `event_ID`, `edu_index` and `edu_msch`.
 
 
-The May 2024 extract covers 2008–2023. Empty cells indicate unavailable or inapplicable values, never an assumed zero. Geographic coordinates describe places named in disaster reports. A national or regional point does not identify a local exposure. Local population totals use the union of 100 km geodesic footprints. For multi-location disasters, age shares use summed location counts for 2,034 disasters and a separate 5 arc-minute union extraction for 402. See the [spatial summaries](../../docs/restricted-inputs.md#s4-spatial-summaries). National counts use the whole country. Bands on episode rows refer to national counts.
+The May 2024 extract covers 2008–2023. Empty cells indicate unavailable or inapplicable values, never an assumed zero. Geographic coordinates describe places named in disaster reports. A national or regional point does not identify a local exposure. Local population totals use the union of 100 km geodesic footprints. For multi-location disasters, age shares use summed location counts for 2,034 disasters and a separate 5 arc-minute union extraction for 402. See the [spatial summaries](../../docs/inputs.md#s4-spatial-summaries). National counts use the whole country. Bands on episode rows refer to national counts.
 
 Join events and locations on `event_ID`. The location table retains all points, including the first point on the event row. Join the first member of each national episode on `first_event_ID`. An episode chains consecutive starts no more than 30 days apart within country and type. Use national_input to select the 1,875 eligible records. Eleven additional Countrywide rows have a foreign name. The 13,488 local events include two without usable population. Of 13,486 model inputs, 9 lack a regressor and 414 are singleton observations. The estimation sample contains 13,063 events.
 

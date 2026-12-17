@@ -4,7 +4,7 @@ The [runner](../code/run-all.sh) starts at the approved geocoding decisions and 
 
 ## Running the analysis
 
-Prepare the bundle below in `restricted/`. Set `FIG1_FOCAL_ID` to the study identifier for the focal flood used in Figure 1c, as supplied with the study records. The public drawing command uses the rendered symbol layer and needs no identifier. Script 01 in stage 04 regenerates this layer from the restricted input bundle.
+Prepare the bundle below in `restricted/`. Set `FIG1_FOCAL_ID` to the study identifier for the focal flood used in Figure 1c, as supplied with the study records. The public drawing command uses the rendered symbol layer and needs no identifier. Script 01 in stage 04 regenerates this layer from the input bundle.
 
 ```sh
 bash code/run-all.sh --full
