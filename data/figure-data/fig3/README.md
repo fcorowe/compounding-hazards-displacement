@@ -1,0 +1,7 @@
+# fig3
+
+Prepared by `code/04_analyses/08_estimate-inputs.R` and read by `code/05_figures/03_falsification.R`.
+
+### estimates.csv
+
+`spec` model identifier · `label` specification description · `estimand` estimator or geographic scale · `term` coefficient or comparison · `est` log ratio · `se` standard error on log scale · `p` two-sided p-value · `n` observations · `irr` displacement ratio · `lo` lower 95% bound · `hi` upper 95% bound.

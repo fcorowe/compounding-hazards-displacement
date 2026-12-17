@@ -1,0 +1,80 @@
+Year,hazard,disp
+2018,Flood,5.378726
+2019,Flood,9.958864
+2022,Flood,19.176519
+2023,Flood,9.702797
+2008,Flood,11.544198
+2009,Flood,7.40955
+2010,Flood,36.244975
+2011,Flood,10.312738
+2012,Landslide,0.046928
+2012,Extreme temperature,0.00355
+2012,Flood,19.792558
+2013,Flood,6.119639
+2013,Landslide,0.005224
+2014,Landslide,0.064545
+2014,Flood,8.160932
+2015,Landslide,0.051933
+2015,Flood,8.290885
+2016,Flood,10.246525
+2016,Landslide,0.019216
+2016,Storm,13.127313
+2017,Storm,7.548236
+2017,Flood,8.636798
+2017,Extreme temperature,0.00421
+2017,Landslide,0.035625
+2018,Landslide,0.190772
+2018,Storm,9.586109
+2018,Extreme temperature,0.023876
+2019,Extreme temperature,0.024471
+2019,Landslide,0.066118
+2019,Storm,13.423428
+2020,Flood,14.126727
+2020,Extreme temperature,0.046511
+2020,Storm,14.779051
+2020,Landslide,0.098981
+2021,Storm,11.514345
+2021,Flood,10.074334
+2021,Landslide,0.036712
+2022,Storm,10.035292
+2023,Storm,9.505661
+2020,Wildfire,1.217357
+2021,Wildfire,0.451328
+2022,Wildfire,0.365839
+2023,Wildfire,0.435121
+2008,Storm,10.011925
+2012,Storm,9.567438
+2014,Storm,9.107468
+2015,Storm,6.303509
+2017,Wildfire,0.414112
+2018,Wildfire,0.42088
+2019,Wildfire,0.529218
+2023,Landslide,0.116017
+2009,Wildfire,0.00836
+2011,Storm,3.072366
+2013,Storm,14.074282
+2013,Wildfire,0.084997
+2014,Wildfire,0.047304
+2015,Wildfire,0.087448
+2016,Wildfire,0.330853
+2008,Landslide,0.0312
+2009,Storm,7.79235
+2010,Landslide,0.07567
+2010,Storm,1.96545
+2022,Landslide,0.037313
+2010,Wildfire,0.0163
+2011,Landslide,0.403
+2013,Extreme temperature,0.01632
+2021,Extreme temperature,0.020112
+2022,Extreme temperature,0.014851
+2023,Extreme temperature,0.004732
+2008,Extreme temperature,0.8292
+2009,Landslide,0.02424
+2011,Extreme temperature,0.088
+2016,Extreme temperature,0.08486
+2014,Extreme temperature,0
+2015,Extreme temperature,0.002032
+2009,Extreme temperature,0.022
+2008,Wildfire,0.0536
+2012,Wildfire,0.058968
+2011,Wildfire,0.0043

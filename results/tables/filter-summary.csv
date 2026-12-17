@@ -1,0 +1,13 @@
+step,events,rows,displacement_M
+0 All IDMC disaster records 2008-2023,17039,21745,402.42
+"1 Core scope: flood, storm, wildfire, landslide, extreme temperature",15822,20304,353.61
+1s Sensitivity-only hazards,21,28,0.01
+2a Local-precision records,13488,17823,113.75
+"2a-x  of which geocoding errors (outside country or corrupt), excluded",0,0,0
+2a Local model: retained Local records,13488,17823,113.75
+2a-i  of which single-location events,11050,11050,70.72
+2b National model: national Countrywide records,1875,1875,215.25
+2b-ii  of which reclassified (no in-country Local location),34,34,6.6
+2b-i  of which incompletely geocoded (362-type),365,365,44.98
+2c Regional records (sensitivity),420,527,23.23
+2d Mixed or foreign-name records (to review),39,79,1.37

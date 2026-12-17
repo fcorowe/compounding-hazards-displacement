@@ -1,0 +1,80 @@
+Year,hazard,N
+2018,Flood,673
+2019,Flood,741
+2022,Flood,1003
+2023,Flood,1710
+2008,Flood,106
+2009,Flood,53
+2010,Flood,90
+2011,Flood,82
+2012,Landslide,6
+2012,Extreme temperature,4
+2012,Flood,91
+2013,Flood,312
+2013,Landslide,77
+2014,Landslide,62
+2014,Flood,349
+2015,Landslide,73
+2015,Flood,272
+2016,Flood,325
+2016,Landslide,33
+2016,Storm,131
+2017,Storm,257
+2017,Flood,463
+2017,Extreme temperature,3
+2017,Landslide,60
+2018,Landslide,224
+2018,Storm,471
+2018,Extreme temperature,14
+2019,Extreme temperature,14
+2019,Landslide,238
+2019,Storm,671
+2020,Flood,909
+2020,Extreme temperature,16
+2020,Storm,434
+2020,Landslide,169
+2021,Storm,384
+2021,Flood,525
+2021,Landslide,102
+2022,Storm,681
+2023,Storm,1186
+2020,Wildfire,237
+2021,Wildfire,124
+2022,Wildfire,239
+2023,Wildfire,263
+2008,Storm,48
+2012,Storm,49
+2014,Storm,142
+2015,Storm,163
+2017,Wildfire,83
+2018,Wildfire,137
+2019,Wildfire,160
+2023,Landslide,304
+2009,Wildfire,5
+2011,Storm,29
+2013,Storm,160
+2013,Wildfire,54
+2014,Wildfire,95
+2015,Wildfire,49
+2016,Wildfire,55
+2008,Landslide,4
+2009,Storm,39
+2010,Landslide,9
+2010,Storm,29
+2022,Landslide,216
+2010,Wildfire,4
+2011,Landslide,3
+2013,Extreme temperature,4
+2021,Extreme temperature,14
+2022,Extreme temperature,23
+2023,Extreme temperature,30
+2008,Extreme temperature,2
+2009,Landslide,6
+2011,Extreme temperature,1
+2016,Extreme temperature,5
+2014,Extreme temperature,1
+2015,Extreme temperature,3
+2009,Extreme temperature,1
+2008,Wildfire,4
+2012,Wildfire,12
+2011,Wildfire,2

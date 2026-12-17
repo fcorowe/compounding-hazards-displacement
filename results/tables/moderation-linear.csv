@@ -1,0 +1,43 @@
+moderator,estimand,term,irr,lo,hi,p,est_lab,mod_lab
+young,PPML,Linear (all variation),0.888746491497324,0.634157310810062,1.24554319990388,0.493398148909325,PPML (total displacement),Population under 15 (%)
+young,PPML,Within country,0.98377026245453,0.283382449259516,3.41518655025655,0.979442048995877,PPML (total displacement),Population under 15 (%)
+young,PPML,Between countries,0.86557014538066,0.652914533272242,1.14748812960164,0.315568244510296,PPML (total displacement),Population under 15 (%)
+young,OLS,Linear (all variation),0.911678730371944,0.792366395417773,1.04895678592525,0.198477799537663,OLS log (typical event),Population under 15 (%)
+young,OLS,Within country,1.42342008090343,1.05915223165317,1.91296837807408,0.0206610782212538,OLS log (typical event),Population under 15 (%)
+young,OLS,Between countries,0.840580418709727,0.713372322452916,0.990472181326962,0.0399046790791075,OLS log (typical event),Population under 15 (%)
+old,PPML,Linear (all variation),1.21188146200702,0.971540096816483,1.51167891347843,0.088383268748796,PPML (total displacement),Population 65 and over (%)
+old,PPML,Within country,1.05429822284819,0.642911456754077,1.72892352597479,0.834038927087867,PPML (total displacement),Population 65 and over (%)
+old,PPML,Between countries,1.24189583323722,0.928561237270062,1.66096235628603,0.144190008668189,PPML (total displacement),Population 65 and over (%)
+old,OLS,Linear (all variation),1.09122500916411,0.983801296773458,1.21037858410082,0.100986966428132,OLS log (typical event),Population 65 and over (%)
+old,OLS,Within country,0.796907751370586,0.642659726343096,0.988177628320035,0.0404734676466835,OLS log (typical event),Population 65 and over (%)
+old,OLS,Between countries,1.16014082562719,1.01713287615701,1.32325556162553,0.0285335540775034,OLS log (typical event),Population 65 and over (%)
+rdi,PPML,Linear (all variation),1.04477395332022,0.774695243363791,1.40900905599569,0.774083229796154,PPML (total displacement),"Relative deprivation (GRDI, 0–100)"
+rdi,PPML,Within country,1.56793641474019,0.816709600238566,3.01015758838907,0.176516331223001,PPML (total displacement),"Relative deprivation (GRDI, 0–100)"
+rdi,PPML,Between countries,0.856757030722969,0.66147789577669,1.10968577238905,0.241433973271271,PPML (total displacement),"Relative deprivation (GRDI, 0–100)"
+rdi,OLS,Linear (all variation),0.887959169755509,0.773502226442806,1.01935257611207,0.0937165930204812,OLS log (typical event),"Relative deprivation (GRDI, 0–100)"
+rdi,OLS,Within country,1.13690312160866,0.922207672722153,1.40158095205194,0.23158139167168,OLS log (typical event),"Relative deprivation (GRDI, 0–100)"
+rdi,OLS,Between countries,0.801398945959537,0.666059161888235,0.964239075646594,0.0204075826636263,OLS log (typical event),"Relative deprivation (GRDI, 0–100)"
+urban,PPML,Linear (all variation),0.85643303282765,0.660570044180271,1.1103705749003,0.242091221145702,PPML (total displacement),Urban share (%)
+urban,PPML,Within country,0.807582616967627,0.615288820081042,1.05997323849047,0.123503961213253,PPML (total displacement),Urban share (%)
+urban,PPML,Between countries,1.14266587057123,0.679157255278435,1.92250805188411,0.615370589550537,PPML (total displacement),Urban share (%)
+urban,OLS,Linear (all variation),0.970851521005749,0.870562583653246,1.08269375865412,0.595745062436886,OLS log (typical event),Urban share (%)
+urban,OLS,Within country,0.940336104686749,0.827399524100098,1.06868805700506,0.347653424665292,OLS log (typical event),Urban share (%)
+urban,OLS,Between countries,1.07097810314669,0.856347043505969,1.33940334834786,0.548864462128097,OLS log (typical event),Urban share (%)
+edu_index,PPML,Linear (all variation),0.879161152001191,0.53466141823783,1.44563326401129,0.611768257519054,PPML (total displacement),"Education index (GDL, 0–1)"
+edu_index,PPML,Within country,0.782825811686191,0.35739420103884,1.71467877671453,0.540499794999971,PPML (total displacement),"Education index (GDL, 0–1)"
+edu_index,PPML,Between countries,0.900345812647612,0.526749556552249,1.53891459853879,0.701104237178863,PPML (total displacement),"Education index (GDL, 0–1)"
+edu_index,OLS,Linear (all variation),1.06790942104699,0.954757711086222,1.19447113997482,0.252217014736278,OLS log (typical event),"Education index (GDL, 0–1)"
+edu_index,OLS,Within country,0.74714204510628,0.588328309959114,0.948826065508199,0.0181592162421841,OLS log (typical event),"Education index (GDL, 0–1)"
+edu_index,OLS,Between countries,1.11788976370365,1.00030383572774,1.24929794244389,0.0513808670886134,OLS log (typical event),"Education index (GDL, 0–1)"
+hc_logmin,PPML,Linear (all variation),1.015417051511,0.730868408727035,1.4107488792615,0.927337646682171,PPML (total displacement),Travel time to healthcare (minutes)
+hc_logmin,PPML,Within country,0.996686822967182,0.602025389736495,1.65007097709154,0.989705610142643,PPML (total displacement),Travel time to healthcare (minutes)
+hc_logmin,PPML,Between countries,1.06314618014,0.472334942238866,2.39296249180455,0.882397652622919,PPML (total displacement),Travel time to healthcare (minutes)
+hc_logmin,OLS,Linear (all variation),0.976834007010891,0.884291133976021,1.07906168069624,0.645121487344747,OLS log (typical event),Travel time to healthcare (minutes)
+hc_logmin,OLS,Within country,1.03993699344311,0.923968939257253,1.17046028755128,0.517318523710095,OLS log (typical event),Travel time to healthcare (minutes)
+hc_logmin,OLS,Between countries,0.851903839598017,0.718034514101744,1.0107315702362,0.0682693920526458,OLS log (typical event),Travel time to healthcare (minutes)
+rural,PPML,Linear (all variation),1.44999199670676,1.1823917395053,1.77815585162436,0.000357604220704342,PPML (total displacement),Rural share (%)
+rural,PPML,Within country,1.47031587244887,1.24528597580145,1.73600988590893,5.40686814983803e-06,PPML (total displacement),Rural share (%)
+rural,PPML,Between countries,1.42382383315666,1.02233791799508,1.98297869244705,0.0365534542299501,PPML (total displacement),Rural share (%)
+rural,OLS,Linear (all variation),1.0276457208937,0.930997272916246,1.13432741254241,0.589269240849966,OLS log (typical event),Rural share (%)
+rural,OLS,Within country,1.00085548046662,0.895881685639753,1.1181294459265,0.987953265245625,OLS log (typical event),Rural share (%)
+rural,OLS,Between countries,1.06347715068049,0.843695784585864,1.34051120164675,0.603169512494769,OLS log (typical event),Rural share (%)

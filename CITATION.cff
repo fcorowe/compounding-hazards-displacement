@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and credit the data providers listed in LICENSE-data.md. MIT applies to the software only."
+type: software
+repository-code: "https://github.com/fcorowe/compounding-hazards-displacement"
+version: "1.0.0"
+license: MIT
+title: "Compounding weather-related hazards increase local displacement worldwide"
+authors:
+  - family-names: "Rowe"
+    given-names: "Francisco"
+  - family-names: "Cabrera"
+    given-names: "Carmen"
+  - family-names: "Beltran"
+    given-names: "Emiliano"
+  - family-names: "Mason"
+    given-names: "Matt"
+  - family-names: "Hoffmann"
+    given-names: "Roman"
+abstract: "Replication code, figure inputs, aggregate results and model estimates for disaster-related internal displacement in 2008–2023."

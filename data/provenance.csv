@@ -1,0 +1,37 @@
+file,producer,sources,export_date,rows,sha256
+data/analysis/correlations.csv,code/04_analyses/27_supplementary-tables.R,"models-stage1, analysis-sample",2026-12-15,8,ce1cca4757561e8cc03b7fd242aee586770d2934d8bebac96ecad312d2d97053
+data/analysis/drought.csv,code/04_analyses/27_supplementary-tables.R,"models-stage1, analysis-sample",2026-12-15,5,26b6fef24f5821d8091f1a568e1e3e4cba492c63a65b855a534a5e7a59aa45cd
+data/analysis/exposure.csv,code/04_analyses/27_supplementary-tables.R,"models-stage1, analysis-sample",2026-12-15,24,e468bdda5703070baae4db685dadc8761de992f1033990587b322097b42c521a
+data/analysis/full-models.csv,code/04_analyses/27_supplementary-tables.R,"models-stage1, analysis-sample",2026-12-15,84,d96b60cd0db4f6b497058b8fe1e02c91b8ee4a3ba4fe7e897041e2aa731663ec
+data/analysis/latitude.csv,code/04_analyses/27_supplementary-tables.R,"models-stage1, analysis-sample",2026-12-15,1,f90c436b01821639edd0543fdf5c708909b4644e8326539098309070f313af14
+data/analysis/proxies.csv,code/04_analyses/27_supplementary-tables.R,"models-stage1, analysis-sample",2026-12-15,8,f9543f13d1148ac7edbc107d3ac0080ccfdb2e25c86f7ef3ddb9ecb86b4bb967
+data/figure-data/fig1/annual.csv,code/04_analyses/01_descriptive-figures.R,analysis-sample via code/04_analyses/figure-one-inputs.R,2026-12-17,79,206606f3dc36397b33ad33006a5396dedebc979af02dd12673661c4654ff1662
+data/figure-data/fig1/bands.csv,code/04_analyses/01_descriptive-figures.R,"analysis-sample, local-events, models-stage1 and Natural Earth 110m",2026-12-15,19,6f0dcf85294e6b429dc47833c8c8189076956827a126f011a5c4aba5c1df30e2
+data/figure-data/fig1/composition.csv,code/04_analyses/01_descriptive-figures.R,"analysis-sample, local-events, models-stage1 and Natural Earth 110m",2026-12-15,29,e0fc871010eeb3f7d9619246f493fa2ef5aa3b22eddf2d7a43acae47f70ac09a
+data/figure-data/fig1/countries.csv,code/04_analyses/01_descriptive-figures.R,"analysis-sample, local-events, models-stage1 and Natural Earth 110m",2026-12-15,176,04fbb1ad0383d14148de32c45e331198b0e36c85961d7a7f1d12881c4234442b
+data/figure-data/fig1/hexagons.csv,code/04_analyses/01_descriptive-figures.R,analysis-sample via code/04_analyses/figure-one-inputs.R and Natural Earth 110m,2026-12-17,1536,2fae38d0a52dd534ee1262c7f64dd51e8ad0acfc539fb988696de7b954efeb33
+data/figure-data/fig1/history.csv,code/04_analyses/01_descriptive-figures.R,"analysis-sample, local-events, models-stage1 and Natural Earth 110m",2026-12-15,22,62c92b7a0c51f814224795581532506b5b45dd25d63a2f4c84d85043e0e5bbac
+data/figure-data/fig1/map-scale.csv,code/04_analyses/01_descriptive-figures.R,analysis-sample via code/04_analyses/figure-one-inputs.R and Natural Earth 110m,2026-12-17,1,fdd0d2386019049730cf59f5e23cda66534f2b87db50b2ece1ed20c6e54916a3
+data/figure-data/fig1/symbols.png,code/04_analyses/01_descriptive-figures.R,analysis-sample via code/04_analyses/figure-one-inputs.R,2026-12-17,,70b7b26b5e4274f75d8eb08ca4d259b14a6090489c3d4fa13711160579c5b546
+data/figure-data/fig1/window-counts.csv,code/04_analyses/01_descriptive-figures.R,analysis-sample via code/04_analyses/figure-one-inputs.R,2026-12-17,1,7758c25fc98a51e2cfaf25dbddb7c9b4e0a493268d738a9835da65deea6d70e6
+data/figure-data/fig2/coefficients.csv,code/04_analyses/01_descriptive-figures.R,"analysis-sample, local-events, models-stage1 and Natural Earth 110m",2026-12-15,26,408ab81a2058224f5dfd73a81028b020d14d604a56efd6c6c072a1f0ad7d394f
+data/figure-data/fig3/estimates.csv,code/04_analyses/08_estimate-inputs.R,falsification-estimates (30 Oct 2026),2026-12-15,42,d805ead55ff717bbc2346a8912540d9b764653cad00f8d0af2c27b397799ba74
+data/figure-data/fig4/distance.csv,code/04_analyses/02_heterogeneity.R,models-stage1 and decay-exposure,2026-12-15,24,780f68696f7f06745ddc209320fb1fca558f62d0c3714e56eb3f11d28853e753
+data/figure-data/fig4/hazard-counts.csv,code/04_analyses/02_heterogeneity.R,models-stage1 and decay-exposure,2026-12-15,5,3b2233231a8aa02dd346697485026844f3831e7174e4e231dd7519cca5e7fbe0
+data/figure-data/fig4/hazards.csv,code/04_analyses/02_heterogeneity.R,models-stage1 and decay-exposure,2026-12-15,10,601cb01de06d8f46928bbe9443ed339e22ff3dd95c092729b11ba6d3c7c3347d
+data/figure-data/fig4/region-counts.csv,code/04_analyses/02_heterogeneity.R,models-stage1 and decay-exposure,2026-12-15,6,38ac91056d60bc49993d7d777c5689361f19f64697cb09a0590d6774c56ca0cc
+data/figure-data/fig4/regions.csv,code/04_analyses/02_heterogeneity.R,models-stage1 and decay-exposure,2026-12-15,12,939553ece6f086357af138aa684825e47da747cc784c4d16c636b526d034f896
+data/figure-data/fig5/curves.csv,code/04_analyses/03_moderation.R,models-stage1,2026-12-15,1440,ae0ad59ada696923511fe5df376e2373774188f242f5537897b1ffd76bf87c3f
+data/figure-data/fig5/density.csv,code/04_analyses/03_moderation.R,models-stage1,2026-12-15,1200,183954b5c33e7e670fa9f2b6aa3ad250c25094eb745121f62258f375c16d34fa
+data/figure-data/fig5/gradients.csv,code/04_analyses/03_moderation.R,models-stage1,2026-12-15,24,9c5b3cc4b6b9c9c9c91c23bf7d86a663269726085e3fdb387521291f9a0a921e
+data/figure-data/fig6/coefficients.csv,code/04_analyses/01_descriptive-figures.R,"analysis-sample, local-events, models-stage1 and Natural Earth 110m",2026-12-15,24,617bbee211ce0ec935983d4237bafcc0160bea9820e05fdeef901166cb9d8e5f
+data/figure-data/figS-compounding-checks/estimates.csv,code/04_analyses/08_estimate-inputs.R,results/tables/convergence/compounding-checks.csv,2026-12-16,420,7993dc24c53bbb507888e9c86d22af9fd763ff1779f1e65774e54520ada38363
+data/figure-data/figS-country/estimates.csv,code/04_analyses/02_heterogeneity.R,models-stage1 and decay-exposure,2026-12-15,66,0560ecfacd778277f27900e6711ada62c71bc160e60fec7047b06761ab92ab0a
+data/figure-data/figS-coverage/countries.csv,code/04_analyses/01_descriptive-figures.R,"analysis-sample, local-events, models-stage1 and Natural Earth 110m",2026-12-15,16,87721362c8b5676e7bb0ac1a89365fe2788fa779af4fd64a224da72f435e3a5b
+data/figure-data/figS-coverage/records.csv,code/04_analyses/01_descriptive-figures.R,"analysis-sample, local-events, models-stage1 and Natural Earth 110m",2026-12-15,79,b30da2d00fdd76c412fa83bca9b92c0172b27cad2e78df21ece69f097f4a5664
+data/figure-data/figS-influence/estimates.csv,code/04_analyses/08_estimate-inputs.R,influence-estimates (30 Oct 2026),2026-12-15,1146,4ee37c063d8e1927a31f4b179280cdd5a1fab2b62d5b4029c295788f6943998d
+data/figure-data/figS-moderation-bins/groups.csv,code/04_analyses/03_moderation.R,models-stage1,2026-12-15,168,31319ffe216247b0c6f3d724f773e9c63d90742b8e79a9ff7b8b0bd866b515af
+data/figure-data/figS-moderation-linear/gradients.csv,code/04_analyses/03_moderation.R,models-stage1,2026-12-15,42,bae6a9a8c59810fee588e361e6792b732619d9beddd7f44fabe45f27ccd86120
+data/figure-data/figS-moderation-rural/curves.csv,code/04_analyses/03_moderation.R,models-stage1,2026-12-15,240,b34ce79fdc89adafe24d26b88104a5d24f78d934d036d32550037feb1c72ecca
+data/figure-data/figS-moderation-rural/density.csv,code/04_analyses/03_moderation.R,models-stage1,2026-12-15,200,c6e60f9c17ec19244ff275039ba95697fe13e40819f5c0fe2516c17f7ff44015
+data/figure-data/figS-speccurve/estimates.csv,code/04_analyses/08_estimate-inputs.R,specification-curve (30 Oct 2026),2026-12-15,80,035a0316fb399c2001cfd34927d38ec8a659b2863ab5a032dfd38082f5918c68

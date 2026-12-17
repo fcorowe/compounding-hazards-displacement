@@ -1,0 +1,7 @@
+# Software and rendering
+
+The archived estimates used R 4.3.3 with fixest 0.14.2. The reproduction used R 4.4.2, fixest 0.13.2, data.table 1.17.8 and ggplot2 3.5.2. The [lockfile](../renv.lock) describes the R 4.4.2 library and dependencies used for replication. Before running the scripts, check that `Rscript --version` reports 4.4.2 and that the active library matches the lockfile.
+
+For plotting use data.table, ggplot2, scales, sf, ggh4x, patchwork, ragg, png and systemfonts. Figure 1c uses png 0.1-8 to read the rendered symbols. The reference PNGs used ragg 1.3.2. Use R with Cairo, Fontconfig commands fc-list and fc-match, static IBM Plex Sans Regular and Bold (OTF 3.004) and en_GB.UTF-8. The runner sets the locale and FIG_WIDTH_MM. Font and graphics library differences can alter pixels across systems. Fitting the models also requires fixest. R spatial operations require the system libraries for sf and terra, including GDAL, GEOS and PROJ. NetCDF input needs ncdf4.
+
+The original Python and NumPy versions were not recorded. Raster extraction used rasterio 1.4.4 with GDAL 3.10.3. The supplied orchestration uses Python 3.11 or later for hashlib.file_digest, plus pandas and NumPy. It requires Bash, gzip and shasum. Historical geocoding and spatial preparation may also require pyreadr, GeoPandas, pycountry, RapidFuzz, Shapely 2, SciPy, pyproj, rasterio and the optional high-resolution Natural Earth package rnaturalearthhires. These preparatory steps are outside the default rebuild.

@@ -1,0 +1,169 @@
+moderator,nbins,estimand,pct,irr,lo,hi,est_lab,mod_lab
+young,3,PPML,16.6666666666667,1.32848420956728,0.650684421737196,2.71232910472599,Total displacement (PPML),Population under 15 (%)
+young,3,PPML,50,1.40507409252671,1.00494873479391,1.96451135977062,Total displacement (PPML),Population under 15 (%)
+young,3,PPML,83.3333333333333,2.0824576150478,1.19253651683831,3.63647540954803,Total displacement (PPML),Population under 15 (%)
+young,3,OLS,16.6666666666667,1.06759656524104,0.89679952364714,1.27092220285671,Typical displacement (OLS),Population under 15 (%)
+young,3,OLS,50,1.36904487430978,1.13516273150024,1.65111469559681,Typical displacement (OLS),Population under 15 (%)
+young,3,OLS,83.3333333333333,1.30020496950713,1.03149784490163,1.63891080440624,Typical displacement (OLS),Population under 15 (%)
+young,4,PPML,12.5,1.63050074061834,0.783632961116056,3.39257381589802,Total displacement (PPML),Population under 15 (%)
+young,4,PPML,37.5,1.02676596414922,0.722868410808609,1.45842359324567,Total displacement (PPML),Population under 15 (%)
+young,4,PPML,62.5,3.71425031023679,1.62465448274158,8.49143957293253,Total displacement (PPML),Population under 15 (%)
+young,4,PPML,87.5,1.42433604257609,0.970831676522718,2.08968579336815,Total displacement (PPML),Population under 15 (%)
+young,4,OLS,12.5,1.03155523958344,0.85761582330271,1.2407725970052,Typical displacement (OLS),Population under 15 (%)
+young,4,OLS,37.5,1.32337770177989,1.06630414335155,1.64242871275314,Typical displacement (OLS),Population under 15 (%)
+young,4,OLS,62.5,1.26810503558751,1.02345117732387,1.57124288574981,Typical displacement (OLS),Population under 15 (%)
+young,4,OLS,87.5,1.37808745255683,1.07227031092953,1.77112525408661,Typical displacement (OLS),Population under 15 (%)
+young,5,PPML,10,1.1279521683613,0.6644559251639,1.91476371257751,Total displacement (PPML),Population under 15 (%)
+young,5,PPML,30,1.35810232961773,0.503442234484178,3.66366151144014,Total displacement (PPML),Population under 15 (%)
+young,5,PPML,50,1.61278980675535,0.917485816935796,2.83502034882787,Total displacement (PPML),Population under 15 (%)
+young,5,PPML,70,2.45141447364137,0.861425189409932,6.97615184168787,Total displacement (PPML),Population under 15 (%)
+young,5,PPML,90,1.81418711231934,0.832742680841913,3.95233119933045,Total displacement (PPML),Population under 15 (%)
+young,5,OLS,10,0.96642474292591,0.78119094020567,1.19558066494411,Typical displacement (OLS),Population under 15 (%)
+young,5,OLS,30,1.37692029586898,1.10593381866568,1.71430647040285,Typical displacement (OLS),Population under 15 (%)
+young,5,OLS,50,1.23212009974639,0.986327824002014,1.53916365660182,Typical displacement (OLS),Population under 15 (%)
+young,5,OLS,70,1.41558363625698,1.12519009448285,1.78092310007364,Typical displacement (OLS),Population under 15 (%)
+young,5,OLS,90,1.27353141941012,0.952981996345659,1.70190232600836,Typical displacement (OLS),Population under 15 (%)
+old,3,PPML,16.6666666666667,2.15474220425545,1.60676841084225,2.88959748988709,Total displacement (PPML),Population 65 and over (%)
+old,3,PPML,50,1.04957119691095,0.771383954083097,1.42808220413982,Total displacement (PPML),Population 65 and over (%)
+old,3,PPML,83.3333333333333,1.98077072227868,1.00541801024261,3.90230989923253,Total displacement (PPML),Population 65 and over (%)
+old,3,OLS,16.6666666666667,1.29848740904794,1.07458886533826,1.56903687153438,Typical displacement (OLS),Population 65 and over (%)
+old,3,OLS,50,1.33971456145689,1.10465835138062,1.62478752270909,Typical displacement (OLS),Population 65 and over (%)
+old,3,OLS,83.3333333333333,1.11352918871303,0.907197086191719,1.36678928205228,Typical displacement (OLS),Population 65 and over (%)
+old,4,PPML,12.5,2.32464225197333,1.501062923139,3.60008998713988,Total displacement (PPML),Population 65 and over (%)
+old,4,PPML,37.5,1.02931117588288,0.661173999945848,1.60242462178516,Total displacement (PPML),Population 65 and over (%)
+old,4,PPML,62.5,1.71797325981856,1.24240240950425,2.37558467278673,Total displacement (PPML),Population 65 and over (%)
+old,4,PPML,87.5,2.04140637273309,1.01362956794299,4.11130467227022,Total displacement (PPML),Population 65 and over (%)
+old,4,OLS,12.5,1.25627888216158,1.01377512634154,1.55679162839654,Typical displacement (OLS),Population 65 and over (%)
+old,4,OLS,37.5,1.2858599871609,1.00913267525363,1.63847227141453,Typical displacement (OLS),Population 65 and over (%)
+old,4,OLS,62.5,1.36610997076246,1.12591860153849,1.65754118429743,Typical displacement (OLS),Population 65 and over (%)
+old,4,OLS,87.5,1.09076714371986,0.876394897703407,1.35757632197149,Typical displacement (OLS),Population 65 and over (%)
+old,5,PPML,10,2.24274845509887,1.38286263837321,3.63732484577466,Total displacement (PPML),Population 65 and over (%)
+old,5,PPML,30,1.14565207500804,0.717689287803246,1.82881185392592,Total displacement (PPML),Population 65 and over (%)
+old,5,PPML,50,1.19692648028378,0.94322234724729,1.51887092517002,Total displacement (PPML),Population 65 and over (%)
+old,5,PPML,70,2.08681958208125,1.11275509816456,3.9135439373325,Total displacement (PPML),Population 65 and over (%)
+old,5,PPML,90,2.10860590942922,0.963686684320666,4.61375979726657,Total displacement (PPML),Population 65 and over (%)
+old,5,OLS,10,1.18276391596064,0.946155112770886,1.47854243137964,Typical displacement (OLS),Population 65 and over (%)
+old,5,OLS,30,1.28485423072192,1.0082929660023,1.63727254862181,Typical displacement (OLS),Population 65 and over (%)
+old,5,OLS,50,1.47263798615787,1.15756322336838,1.87347230327907,Typical displacement (OLS),Population 65 and over (%)
+old,5,OLS,70,1.21032387910578,0.99979908566376,1.46517826765279,Typical displacement (OLS),Population 65 and over (%)
+old,5,OLS,90,1.09365794323906,0.870521314837843,1.37399013260541,Typical displacement (OLS),Population 65 and over (%)
+rdi,3,PPML,16.6666666666667,1.3053682130115,0.818585125531137,2.08162366795417,Total displacement (PPML),"Relative deprivation (GRDI, 0–100)"
+rdi,3,PPML,50,2.01078919693965,1.33116785122562,3.03738795284647,Total displacement (PPML),"Relative deprivation (GRDI, 0–100)"
+rdi,3,PPML,83.3333333333333,1.79933112239982,0.86760539129561,3.7316417354229,Total displacement (PPML),"Relative deprivation (GRDI, 0–100)"
+rdi,3,OLS,16.6666666666667,1.13317159668237,0.943899490201324,1.36039682281616,Typical displacement (OLS),"Relative deprivation (GRDI, 0–100)"
+rdi,3,OLS,50,1.24200024149904,1.01428856411451,1.52083406484066,Typical displacement (OLS),"Relative deprivation (GRDI, 0–100)"
+rdi,3,OLS,83.3333333333333,1.35900192233018,1.07555575498957,1.71714596507834,Typical displacement (OLS),"Relative deprivation (GRDI, 0–100)"
+rdi,4,PPML,12.5,1.13725633252688,0.739233697808082,1.74958469792088,Total displacement (PPML),"Relative deprivation (GRDI, 0–100)"
+rdi,4,PPML,37.5,2.03285886429056,1.35906545426737,3.04070355783741,Total displacement (PPML),"Relative deprivation (GRDI, 0–100)"
+rdi,4,PPML,62.5,2.22247464648794,1.58964023932097,3.10723988491358,Total displacement (PPML),"Relative deprivation (GRDI, 0–100)"
+rdi,4,PPML,87.5,2.06891098822513,0.818916126663767,5.22689996915414,Total displacement (PPML),"Relative deprivation (GRDI, 0–100)"
+rdi,4,OLS,12.5,0.996723542608685,0.787057989517626,1.26224221546786,Typical displacement (OLS),"Relative deprivation (GRDI, 0–100)"
+rdi,4,OLS,37.5,1.51552774675649,1.24663032938549,1.84242617642794,Typical displacement (OLS),"Relative deprivation (GRDI, 0–100)"
+rdi,4,OLS,62.5,1.2168764322396,0.99043317216818,1.49509153464493,Typical displacement (OLS),"Relative deprivation (GRDI, 0–100)"
+rdi,4,OLS,87.5,1.31654806147195,1.04034136988424,1.66608658305919,Typical displacement (OLS),"Relative deprivation (GRDI, 0–100)"
+rdi,5,PPML,10,1.03966805376889,0.664241662700767,1.62728374735284,Total displacement (PPML),"Relative deprivation (GRDI, 0–100)"
+rdi,5,PPML,30,1.69039972093911,1.13618596293609,2.51495028962238,Total displacement (PPML),"Relative deprivation (GRDI, 0–100)"
+rdi,5,PPML,50,2.34364514045943,1.56535225144939,3.50890512938117,Total displacement (PPML),"Relative deprivation (GRDI, 0–100)"
+rdi,5,PPML,70,2.46803232850427,1.39435706914413,4.36845318127948,Total displacement (PPML),"Relative deprivation (GRDI, 0–100)"
+rdi,5,PPML,90,1.75851056205825,0.600573460833516,5.14901106781946,Total displacement (PPML),"Relative deprivation (GRDI, 0–100)"
+rdi,5,OLS,10,1.05950324096135,0.805706356211098,1.39324594990969,Typical displacement (OLS),"Relative deprivation (GRDI, 0–100)"
+rdi,5,OLS,30,1.33391996748777,1.10409199774322,1.61158896477792,Typical displacement (OLS),"Relative deprivation (GRDI, 0–100)"
+rdi,5,OLS,50,1.18975599075603,0.964149389686041,1.46815351716481,Typical displacement (OLS),"Relative deprivation (GRDI, 0–100)"
+rdi,5,OLS,70,1.48612140892555,1.16610419287823,1.89396183939242,Typical displacement (OLS),"Relative deprivation (GRDI, 0–100)"
+rdi,5,OLS,90,1.19246020595475,0.92189455726819,1.5424338191119,Typical displacement (OLS),"Relative deprivation (GRDI, 0–100)"
+urban,3,PPML,16.6666666666667,0.99668766462345,0.608263337614421,1.63315169496909,Total displacement (PPML),Urban share (%)
+urban,3,PPML,50,3.17169282052917,1.93674836544423,5.19408485236488,Total displacement (PPML),Urban share (%)
+urban,3,PPML,83.3333333333333,1.24636596150701,0.957607831384006,1.62219653922228,Total displacement (PPML),Urban share (%)
+urban,3,OLS,16.6666666666667,1.30928038359167,1.03461339971328,1.65686537921606,Typical displacement (OLS),Urban share (%)
+urban,3,OLS,50,1.22018537494739,1.05675419399818,1.40889182904731,Typical displacement (OLS),Urban share (%)
+urban,3,OLS,83.3333333333333,1.18610213265863,0.995634206216923,1.41300716700249,Typical displacement (OLS),Urban share (%)
+urban,4,PPML,12.5,0.978840134245821,0.522314756235827,1.83438816723336,Total displacement (PPML),Urban share (%)
+urban,4,PPML,37.5,3.02021097472866,1.42909407678514,6.3828368475163,Total displacement (PPML),Urban share (%)
+urban,4,PPML,62.5,2.4174477031832,1.15860293405313,5.0440519576293,Total displacement (PPML),Urban share (%)
+urban,4,PPML,87.5,0.968626141945652,0.696482657845361,1.34710691255838,Total displacement (PPML),Urban share (%)
+urban,4,OLS,12.5,1.20790874150253,0.951923574628048,1.53273179348282,Typical displacement (OLS),Urban share (%)
+urban,4,OLS,37.5,1.34883984453453,1.07860830643355,1.68677444383842,Typical displacement (OLS),Urban share (%)
+urban,4,OLS,62.5,1.31081941130966,1.10884827867957,1.54957856913691,Typical displacement (OLS),Urban share (%)
+urban,4,OLS,87.5,1.09972082241242,0.891241940617174,1.35696698296084,Typical displacement (OLS),Urban share (%)
+urban,5,PPML,10,0.68181609306878,0.334096041348373,1.39143577664495,Total displacement (PPML),Urban share (%)
+urban,5,PPML,30,2.89260451488199,1.20913213518625,6.9199722975081,Total displacement (PPML),Urban share (%)
+urban,5,PPML,50,2.24972887105097,1.28194416202258,3.94812827514644,Total displacement (PPML),Urban share (%)
+urban,5,PPML,70,3.04903111715491,1.91872913299458,4.8451814242637,Total displacement (PPML),Urban share (%)
+urban,5,PPML,90,0.897594531382287,0.65364165111013,1.2325957830243,Total displacement (PPML),Urban share (%)
+urban,5,OLS,10,1.15976578374719,0.918121293364898,1.46500977906865,Typical displacement (OLS),Urban share (%)
+urban,5,OLS,30,1.41071603758401,1.08524724739565,1.83379385985321,Typical displacement (OLS),Urban share (%)
+urban,5,OLS,50,1.27783162774426,1.06762681332916,1.5294236230091,Typical displacement (OLS),Urban share (%)
+urban,5,OLS,70,1.27924366163678,1.00911200924094,1.62168751422236,Typical displacement (OLS),Urban share (%)
+urban,5,OLS,90,1.1021398518582,0.89743426898643,1.35353896662084,Typical displacement (OLS),Urban share (%)
+edu_index,3,PPML,16.6666666666667,1.75206648997732,1.27899771113638,2.40011139861539,Total displacement (PPML),"Education index (GDL, 0–1)"
+edu_index,3,PPML,50,2.19597984730233,1.05257607590932,4.58145268558563,Total displacement (PPML),"Education index (GDL, 0–1)"
+edu_index,3,PPML,83.3333333333333,1.23665051051402,0.803146277157172,1.90414190870401,Total displacement (PPML),"Education index (GDL, 0–1)"
+edu_index,3,OLS,16.6666666666667,1.32063800187304,1.08122940375231,1.61305706812869,Typical displacement (OLS),"Education index (GDL, 0–1)"
+edu_index,3,OLS,50,1.26802918192129,1.05742896081255,1.52057307468525,Typical displacement (OLS),"Education index (GDL, 0–1)"
+edu_index,3,OLS,83.3333333333333,1.15677098653077,0.946340128183643,1.41399384368038,Typical displacement (OLS),"Education index (GDL, 0–1)"
+edu_index,4,PPML,12.5,1.88610447129127,1.46329627409431,2.43107984323047,Total displacement (PPML),"Education index (GDL, 0–1)"
+edu_index,4,PPML,37.5,1.26079844900829,0.804844936949412,1.97505464226039,Total displacement (PPML),"Education index (GDL, 0–1)"
+edu_index,4,PPML,62.5,2.00274523531558,0.611058057038454,6.56400554968352,Total displacement (PPML),"Education index (GDL, 0–1)"
+edu_index,4,PPML,87.5,2.08053023637093,1.19451104268199,3.62374721520765,Total displacement (PPML),"Education index (GDL, 0–1)"
+edu_index,4,OLS,12.5,1.33088215096345,1.07296825315693,1.65079189858755,Typical displacement (OLS),"Education index (GDL, 0–1)"
+edu_index,4,OLS,37.5,1.3357370423625,1.11624905083707,1.59838294599343,Typical displacement (OLS),"Education index (GDL, 0–1)"
+edu_index,4,OLS,62.5,1.05890302804538,0.834498217457574,1.34365250799433,Typical displacement (OLS),"Education index (GDL, 0–1)"
+edu_index,4,OLS,87.5,1.28161858439289,1.01685080474124,1.61532664202319,Typical displacement (OLS),"Education index (GDL, 0–1)"
+edu_index,5,PPML,10,1.77498321580661,1.4288183709586,2.20501463337251,Total displacement (PPML),"Education index (GDL, 0–1)"
+edu_index,5,PPML,30,1.55108078541382,0.927515577264246,2.59386652025417,Total displacement (PPML),"Education index (GDL, 0–1)"
+edu_index,5,PPML,50,2.823642685425,0.777624326090856,10.2529688789887,Total displacement (PPML),"Education index (GDL, 0–1)"
+edu_index,5,PPML,70,1.18576064919174,0.503806787010087,2.79080860644194,Total displacement (PPML),"Education index (GDL, 0–1)"
+edu_index,5,PPML,90,1.70752121046606,0.757884569933176,3.84706167648796,Total displacement (PPML),"Education index (GDL, 0–1)"
+edu_index,5,OLS,10,1.35253924483045,1.08627029696244,1.68407661879554,Typical displacement (OLS),"Education index (GDL, 0–1)"
+edu_index,5,OLS,30,1.38770948242497,1.11948210519176,1.7202040110166,Typical displacement (OLS),"Education index (GDL, 0–1)"
+edu_index,5,OLS,50,1.21676188927876,0.961595749470113,1.53963814421711,Typical displacement (OLS),"Education index (GDL, 0–1)"
+edu_index,5,OLS,70,1.15167501712149,0.913753373112258,1.45154631883239,Typical displacement (OLS),"Education index (GDL, 0–1)"
+edu_index,5,OLS,90,1.16200979506756,0.889581199636233,1.51786791850491,Typical displacement (OLS),"Education index (GDL, 0–1)"
+hc_logmin,3,PPML,16.6666666666667,1.36456390567195,0.937432522000985,1.9863132641143,Total displacement (PPML),Travel time to healthcare (minutes)
+hc_logmin,3,PPML,50,2.2457449259889,1.41512591590401,3.56390213473203,Total displacement (PPML),Travel time to healthcare (minutes)
+hc_logmin,3,PPML,83.3333333333333,1.72112010309896,0.966392347602134,3.06527097057576,Total displacement (PPML),Travel time to healthcare (minutes)
+hc_logmin,3,OLS,16.6666666666667,1.17767793079534,0.960317878914938,1.44423564231613,Typical displacement (OLS),Travel time to healthcare (minutes)
+hc_logmin,3,OLS,50,1.30412090634167,1.09865028092906,1.54801884446725,Typical displacement (OLS),Travel time to healthcare (minutes)
+hc_logmin,3,OLS,83.3333333333333,1.27478574149195,0.991573282855946,1.63888914194077,Typical displacement (OLS),Travel time to healthcare (minutes)
+hc_logmin,4,PPML,12.5,1.53912209673339,0.852887211599109,2.77750304663552,Total displacement (PPML),Travel time to healthcare (minutes)
+hc_logmin,4,PPML,37.5,1.19975802262101,0.896067913468199,1.60637301169757,Total displacement (PPML),Travel time to healthcare (minutes)
+hc_logmin,4,PPML,62.5,4.32327023292881,1.9741928462157,9.46749733328036,Total displacement (PPML),Travel time to healthcare (minutes)
+hc_logmin,4,PPML,87.5,1.39684594763977,0.595848162879205,3.27462384378148,Total displacement (PPML),Travel time to healthcare (minutes)
+hc_logmin,4,OLS,12.5,1.06109174530106,0.852664287147815,1.32046774905076,Typical displacement (OLS),Travel time to healthcare (minutes)
+hc_logmin,4,OLS,37.5,1.41384148365744,1.17255166677634,1.70478435837826,Typical displacement (OLS),Travel time to healthcare (minutes)
+hc_logmin,4,OLS,62.5,1.32235758117694,1.04155400412397,1.67886596909286,Typical displacement (OLS),Travel time to healthcare (minutes)
+hc_logmin,4,OLS,87.5,1.21845730423327,0.930318195390589,1.59583915438319,Typical displacement (OLS),Travel time to healthcare (minutes)
+hc_logmin,5,PPML,10,1.74477529195169,0.978560732904476,3.11093702929347,Total displacement (PPML),Travel time to healthcare (minutes)
+hc_logmin,5,PPML,30,0.866101602665883,0.560375195200354,1.33862453685555,Total displacement (PPML),Travel time to healthcare (minutes)
+hc_logmin,5,PPML,50,3.56140299278334,1.53710662147249,8.25160148282737,Total displacement (PPML),Travel time to healthcare (minutes)
+hc_logmin,5,PPML,70,2.62895366791907,1.62837659811039,4.24434826445263,Total displacement (PPML),Travel time to healthcare (minutes)
+hc_logmin,5,PPML,90,1.50517381980175,0.533991001801992,4.24267116893603,Total displacement (PPML),Travel time to healthcare (minutes)
+hc_logmin,5,OLS,10,1.16908545770014,0.845867837632163,1.61580893208083,Typical displacement (OLS),Travel time to healthcare (minutes)
+hc_logmin,5,OLS,30,1.24550147121794,1.00846952199251,1.53824570894427,Typical displacement (OLS),Travel time to healthcare (minutes)
+hc_logmin,5,OLS,50,1.32420758294263,1.08744398167591,1.61252050889126,Typical displacement (OLS),Travel time to healthcare (minutes)
+hc_logmin,5,OLS,70,1.26099188513544,0.96561484293745,1.64672337631045,Typical displacement (OLS),Travel time to healthcare (minutes)
+hc_logmin,5,OLS,90,1.237977652086,0.933775600696809,1.64128155192823,Typical displacement (OLS),Travel time to healthcare (minutes)
+rural,3,PPML,16.6666666666667,1.15303495502812,0.838058619606323,1.5863921406133,Total displacement (PPML),Rural share (%)
+rural,3,PPML,50,3.35770908253789,1.79197774406427,6.29149012609224,Total displacement (PPML),Rural share (%)
+rural,3,PPML,83.3333333333333,1.53480972635698,1.06376948465074,2.21442796593607,Total displacement (PPML),Rural share (%)
+rural,3,OLS,16.6666666666667,1.23394365262496,1.01512098234849,1.4999364256375,Typical displacement (OLS),Rural share (%)
+rural,3,OLS,50,1.30545925669982,1.12783159287642,1.51106236220676,Typical displacement (OLS),Rural share (%)
+rural,3,OLS,83.3333333333333,1.2346348783713,0.974175432096607,1.56473180565671,Typical displacement (OLS),Rural share (%)
+rural,4,PPML,12.5,0.998682277418133,0.678586368465973,1.46977059601674,Total displacement (PPML),Rural share (%)
+rural,4,PPML,37.5,3.38196694818649,1.30984450212055,8.73210554390915,Total displacement (PPML),Rural share (%)
+rural,4,PPML,62.5,1.42399588928486,0.858477455729737,2.36204722577891,Total displacement (PPML),Rural share (%)
+rural,4,PPML,87.5,1.46403645167509,0.934825995593965,2.29283603786771,Total displacement (PPML),Rural share (%)
+rural,4,OLS,12.5,1.29890021874305,1.0324023310432,1.63419020620184,Typical displacement (OLS),Rural share (%)
+rural,4,OLS,37.5,1.17440872046807,0.958743706147862,1.43858659396376,Typical displacement (OLS),Rural share (%)
+rural,4,OLS,62.5,1.2973101348964,1.06550324473176,1.57954806278289,Typical displacement (OLS),Rural share (%)
+rural,4,OLS,87.5,1.24402751695911,0.973131463705759,1.59033442106379,Typical displacement (OLS),Rural share (%)
+rural,5,PPML,10,0.992257187234642,0.720679236431593,1.36617551310882,Total displacement (PPML),Rural share (%)
+rural,5,PPML,30,3.39645449017279,1.25182863258867,9.21524145038902,Total displacement (PPML),Rural share (%)
+rural,5,PPML,50,2.16185215508271,1.11484059827073,4.19217307629913,Total displacement (PPML),Rural share (%)
+rural,5,PPML,70,1.21647541464058,0.565913856488446,2.61490758259104,Total displacement (PPML),Rural share (%)
+rural,5,PPML,90,1.84216484932485,0.964037608505241,3.52016487961484,Total displacement (PPML),Rural share (%)
+rural,5,OLS,10,1.27638281146893,0.98772445360071,1.64940037221343,Typical displacement (OLS),Rural share (%)
+rural,5,OLS,30,1.23358132120481,0.971935354637143,1.56566264285501,Typical displacement (OLS),Rural share (%)
+rural,5,OLS,50,1.25042560934632,1.0371044029402,1.50762469050985,Typical displacement (OLS),Rural share (%)
+rural,5,OLS,70,1.2800257814783,1.00235624842501,1.63461444354105,Typical displacement (OLS),Rural share (%)
+rural,5,OLS,90,1.23130177618402,0.955246978175769,1.58713306471717,Typical displacement (OLS),Rural share (%)

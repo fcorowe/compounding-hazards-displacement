@@ -1,0 +1,11 @@
+library(data.table)
+source("code/04_analyses/figure-data.R")
+root <- Sys.getenv("OUT_DIR", "build")
+put("fig3", "estimates", fread(file.path(root, "falsification-estimates.csv")))
+put("figS-influence", "estimates", fread(file.path(root, "influence-estimates.csv")))
+put("figS-speccurve", "estimates", fread(file.path(root, "specification-curve.csv")))
+# Preserve the accepted estimates and their precision for Figure S13.
+accepted <- file.path(root, "convergence", "compounding-checks.csv")
+target <- file.path("data", "figure-data", "figS-compounding-checks", "estimates.csv")
+dir.create(dirname(target), recursive = TRUE, showWarnings = FALSE)
+stopifnot(file.copy(accepted, target, overwrite = TRUE))

@@ -1,0 +1,31 @@
+{
+  "title": "Compounding weather-related hazards increase local displacement worldwide",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Rowe, Francisco"
+    },
+    {
+      "name": "Cabrera, Carmen"
+    },
+    {
+      "name": "Beltran, Emiliano"
+    },
+    {
+      "name": "Mason, Matt"
+    },
+    {
+      "name": "Hoffmann, Roman"
+    }
+  ],
+  "description": "Software and results for the analysis of compounding weather-related hazards and internal displacement worldwide, 2008–2023. The package includes analytical code, model estimates, aggregate results and the inputs needed to redraw all six main and eight supplementary figures offline. Refitting the models requires separately obtained study records and spatial extracts. Event, location and national episode tables are excluded. MIT applies to the software only. See LICENSE-data.md for source attribution and data terms.",
+  "license": "mit",
+  "keywords": [
+    "internal displacement",
+    "compounding hazards",
+    "disasters",
+    "spatial analysis",
+    "replication"
+  ],
+  "version": "1.0.0"
+}

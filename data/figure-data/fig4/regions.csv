@@ -1,0 +1,13 @@
+group,estimand,irr,lo,hi,type
+East Asia & Pacific,Total displacement (PPML),1.28992137955038,0.989105959478697,1.68222337503466,same
+The Americas,Total displacement (PPML),2.0430989524842,0.895029131415968,4.66381839777463,same
+Sub-Saharan Africa,Total displacement (PPML),0.896691549389235,0.607415890352957,1.323731808002,same
+South Asia,Total displacement (PPML),2.89787533250566,1.74559829805397,4.81077545280989,same
+Europe & Central Asia,Total displacement (PPML),1.12268568902791,0.603398678191457,2.08887291587362,same
+Middle East & North Africa,Total displacement (PPML),1.28443937695691,0.401385809949543,4.11022131869795,same
+East Asia & Pacific,Typical displacement (OLS),1.44154560465214,1.06082808393037,1.9588977344875,same
+The Americas,Typical displacement (OLS),1.33048755442194,1.04091823591614,1.70061112524719,same
+Sub-Saharan Africa,Typical displacement (OLS),1.06237681086854,0.84645790493867,1.33337343970223,same
+South Asia,Typical displacement (OLS),0.862147950439665,0.679150491700712,1.09445417110126,same
+Europe & Central Asia,Typical displacement (OLS),1.07784850151733,0.828708466305996,1.40188913165295,same
+Middle East & North Africa,Typical displacement (OLS),1.00125499143092,0.344908422554751,2.90660213641546,same

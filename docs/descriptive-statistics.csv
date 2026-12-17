@@ -1,0 +1,38 @@
+section,quantity,value
+Fig. 1,Displacements,353605198
+Fig. 1,Flood and storm share (%),98.0163724855651
+Fig. 1,Local median,100
+Fig. 1,Local 99th percentile,150000
+Fig. 1,Events at or above threshold,136
+Fig. 1,Share of local displacement (%),70.0681487516328
+Fig. 1,Five-country share of largest (%),87.7895159469022
+Fig. 1,Local preceding same type (%),56.1906880189798
+Fig. 1,Local five or more (%),20.2772835112693
+Fig. 5,Minimum typical ratio young,0.931177034771042
+Fig. 5,Minimum typical ratio old,1.12749448307695
+Fig. 5,Minimum typical ratio rdi,1.01063935210652
+Fig. 5,Minimum typical ratio urban,1.04301934340605
+Fig. 5,Minimum typical ratio edu_index,1.12696455579222
+Fig. 5,Minimum typical ratio hc_logmin,1.09818769338834
+Fig. 5,Minimum typical ratio rural,1.12679480360555
+Fig. 6,National record displacements,215250515
+S3,Coarse events (%),40.1527510010381
+S3,Displacements in coarse events (%),53.8165956361215
+S3,Preceding same type among coarse (%),73.3518005540166
+S3,Preceding same type among other (%),44.6908685416925
+S4,Multiple locations,2436
+S5,Same count mean,3.07296455583568
+S5,Same count median,1
+S5,Same count maximum,60
+S5,Different count maximum,84
+S5,Count correlation,0.408973227181573
+S10,Density median,13
+S10,Density 90th percentile,97.4999999999999
+S10,Density maximum,579.999999999999
+S10,Density and same count correlation,0.436599432813075
+S13,Date precision Day,7823
+S13,Date precision Month,1156
+S13,Date precision unknown,3788
+S13,Date precision Week,707
+S13,Date precision Year,12
+S13,Month-dated displacement (%),15.8190364322569
